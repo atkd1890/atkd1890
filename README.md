@@ -78,19 +78,19 @@
 
 ---
 
-### 🤖 AI & Automation
-
-- 🧠 Designing multi-agent workflows and AI-powered operations
-- 🐍 Python automation bots, data pipelines, and scripting
-- ⚡ Edge-first web apps & content automation (Cloudflare Workers, GitHub Actions, headless CMS)
-
----
-
 ### 📈 Contribution Activity
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=atkd1890&theme=tokyonight" alt="atkd1890 GitHub Profile Summary" />
 </p>
+
+---
+
+### 🤖 AI & Automation
+
+- 🧠 Designing multi-agent workflows and AI-powered operations
+- 🐍 Python automation bots, data pipelines, and scripting
+- ⚡ Edge-first web apps & content automation (Cloudflare Workers, GitHub Actions, headless CMS)
 
 ---
 
