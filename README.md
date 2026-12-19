@@ -1,6 +1,6 @@
 <h1 align="center">Hi there 👋</h1>
 
-<h3 align="center">I'm Tuan Nguyen (atkd1890)</h3>
+<h3 align="center">I'm Tuấn Nguyễn (atkd1890)</h3>
 
 <p align="center">
   🚀 Tech × Media Ecosystem Builder | 💻 Senior System Engineer | 🤖 AI & Automation
