@@ -95,7 +95,6 @@
   <a href="https://linkedin.com/in/atkd1890"><img alt="LinkedIn atkd1890" src="https://img.shields.io/badge/LinkedIn-atkd1890-4f4e5a?style=flat-square&labelColor=2a282d&logo=linkedin&logoColor=white" /></a>
   <a href="https://x.com/atkd1890"><img alt="X @atkd1890" src="https://img.shields.io/badge/X-%40atkd1890-4f4e5a?style=flat-square&labelColor=2a282d&logo=x&logoColor=white" /></a>
   <a href="mailto:hi@atkd1890.me"><img alt="Email hi@atkd1890.me" src="https://img.shields.io/badge/Email-hi%40atkd1890.me-4f4e5a?style=flat-square&labelColor=2a282d&logo=maildotru&logoColor=white" /></a>
-  <a href="https://github.com/atkd1890me"><img alt="ATKD Inc." src="https://img.shields.io/badge/Studio-ATKD_Inc.-4f4e5a?style=flat-square&labelColor=2a282d&logo=github&logoColor=white" /></a>
 </p>
 
 ---
