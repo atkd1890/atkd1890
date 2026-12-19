@@ -15,7 +15,7 @@
   - 💻 **Senior System Engineer** với hơn 10 năm kinh nghiệm từ mobile app (iOS / Android), indie game (Unity) đến hệ thống web full-stack, cloud/DevOps và điều phối phát triển offshore
   - 🤖 Xây dựng AI agents, automation bots và hệ thống vận hành cho solo operator & doanh nghiệp
   - 🌏 Sống và làm việc tại Tokyo từ năm 2009 (học bổng MEXT — Đại học Osaka & Đại học Kumamoto, Kỹ thuật Máy tính)
-  - 🎨 Creator đằng sau **ATKD Inc.** ([atkd1890.me](https://atkd1890.me)) — khởi nghiệp, lập trình, thiết kế, media & storytelling
+  - 🎨 Creator đằng sau **[ATKD Inc.](https://github.com/atkd1890me)** — khởi nghiệp, lập trình, thiết kế, media & storytelling
 
   **🎯 Trọng tâm hiện tại**
   - 🤖 Hệ thống multi-agent & AI automation (Python, agent workflows, tự động hóa vận hành)
@@ -32,7 +32,7 @@
   - 💻 **シニアシステムエンジニア**として10年以上の経験 — iOS / Androidアプリ、Unityゲーム開発からフルスタックWeb、クラウド・DevOps、オフショア開発リードまで幅広く担当
   - 🤖 AIエージェント、自動化ボット、少人数・ソロ運用のための業務自動化システムを設計・開発
   - 🌏 2009年より国費留学生（MEXT）として来日（大阪大学・熊本大学 情報電気電子工学科卒）
-  - 🎨 **ATKD Inc.**（[atkd1890.me](https://atkd1890.me)）を拠点に、起業・開発・デザイン・メディア制作を発信
+  - 🎨 **[ATKD Inc.](https://github.com/atkd1890me)** を拠点に、起業・開発・デザイン・メディア制作を発信
 
   **🎯 現在のフォーカス**
   - 🤖 AIエージェント＆業務自動化（Python、エージェントワークフロー、運用自動化）
@@ -48,7 +48,7 @@
 - 💻 **Senior System Engineer** with 10+ years of experience spanning native mobile (iOS / Android), Unity games, full-stack web, cloud/DevOps, and offshore engineering leadership
 - 🤖 Building AI agents, automation bots, and solo-operator workflows
 - 🌏 Based in Tokyo since 2009 (MEXT Scholar — Osaka University & Kumamoto University, Computer Engineering)
-- 🎨 Creator behind **ATKD Inc.** ([atkd1890.me](https://atkd1890.me)) — startups, coding, design, media & storytelling
+- 🎨 Creator behind **[ATKD Inc.](https://github.com/atkd1890me)** — startups, coding, design, media & storytelling
 
 ---
 
