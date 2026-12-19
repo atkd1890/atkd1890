@@ -11,11 +11,10 @@
 </p>
 
 <p align="center">
-  <a href="https://atkd1890.me">🌐 Website</a> •
   <a href="https://atkd1890.github.io">📝 Devlog</a> •
   <a href="https://linkedin.com/in/atkd1890">💼 LinkedIn</a> •
   <a href="https://x.com/atkd1890">𝕏 X</a> •
-  <a href="https://github.com/atkd1890">💻 GitHub</a>
+  <a href="https://github.com/atkd1890me">🏢 ATKD Inc.</a>
 </p>
 
 <details>
@@ -105,11 +104,10 @@
 
 ### 📫 Contact Me
 
-- 🌐 Website: https://atkd1890.me
 - 📝 Devlog: https://atkd1890.github.io
 - 💼 LinkedIn: https://linkedin.com/in/atkd1890
 - 𝕏 X: https://x.com/atkd1890
-- 📧 Email: hi@atkd1890.me
+- 🏢 Studio: https://github.com/atkd1890me
 
 ---
 
