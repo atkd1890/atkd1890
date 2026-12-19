@@ -7,10 +7,6 @@
 </p>
 
 <p align="center">
-  <em>Solo by headcount. A company by output.</em>
-</p>
-
-<p align="center">
   <a href="https://atkd1890.github.io">📝 Devlog</a> •
   <a href="https://linkedin.com/in/atkd1890">💼 LinkedIn</a> •
   <a href="https://x.com/atkd1890">𝕏 X</a> •
@@ -20,8 +16,6 @@
 <details>
   <summary>🇻🇳 <b>Tiếng Việt</b> (bấm để xem)</summary>
   <br />
-
-  > *Làm một mình nhưng kết quả như một công ty.*
 
   **🚀 Về mình**
   - 🏢 Founder & CEO tại **THN Group Inc.** (Tokyo, Nhật Bản) — xây dựng hệ sinh thái Media, Tech và Platform kết nối cộng đồng Việt – Nhật (THN Media, THN Tech, THN Platform / TAIHEN Network, ETSU, TALENTO)
@@ -39,8 +33,6 @@
 <details>
   <summary>🇯🇵 <b>日本語</b>（クリックして表示）</summary>
   <br />
-
-  > *ひとりで、会社ひとつ分。*
 
   **🚀 自己紹介**
   - 🏢 **株式会社THN Group** 代表取締役CEO（東京）— 日越クロスボーダーのメディア・テック・プラットフォーム事業（THN Media / THN Tech / THN Platform・TAIHEN Network・ETSU・TALENTO）を展開
