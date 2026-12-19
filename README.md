@@ -7,10 +7,10 @@
 </p>
 
 <p align="center">
-  <a href="https://atkd1890.github.io">📝 Devlog</a> •
-  <a href="https://linkedin.com/in/atkd1890">💼 LinkedIn</a> •
-  <a href="https://x.com/atkd1890">𝕏 X</a> •
-  <a href="https://github.com/atkd1890me">🏢 ATKD Inc.</a>
+  <a href="https://atkd1890.github.io"><img alt="Devlog atkd1890.github.io" src="https://img.shields.io/badge/Devlog-atkd1890.github.io-4f4e5a?style=flat-square&labelColor=2a282d&logo=github&logoColor=white" /></a>
+  <a href="https://linkedin.com/in/atkd1890"><img alt="LinkedIn atkd1890" src="https://img.shields.io/badge/LinkedIn-atkd1890-4f4e5a?style=flat-square&labelColor=2a282d&logo=linkedin&logoColor=white" /></a>
+  <a href="https://x.com/atkd1890"><img alt="X @atkd1890" src="https://img.shields.io/badge/X-%40atkd1890-4f4e5a?style=flat-square&labelColor=2a282d&logo=x&logoColor=white" /></a>
+  <a href="https://github.com/atkd1890me"><img alt="ATKD Inc." src="https://img.shields.io/badge/Studio-ATKD_Inc.-4f4e5a?style=flat-square&labelColor=2a282d&logo=github&logoColor=white" /></a>
 </p>
 
 <details>
@@ -91,17 +91,6 @@
 - 🤖 AI Agents & Automation Systems (Python, agent tooling, solo-operator OS)
 - ☁️ Modern Web & Edge Infrastructure (Next.js, Astro, Cloudflare Workers, Supabase)
 - 🌐 Scaling Vietnam–Japan cross-border platforms and digital products at THN Group
-
----
-
-### 📫 Contact Me
-
-<p align="center">
-  <a href="https://atkd1890.github.io"><img alt="Devlog atkd1890.github.io" src="https://img.shields.io/badge/Devlog-atkd1890.github.io-4f4e5a?style=flat-square&labelColor=2a282d&logo=github&logoColor=white" /></a>
-  <a href="https://linkedin.com/in/atkd1890"><img alt="LinkedIn atkd1890" src="https://img.shields.io/badge/LinkedIn-atkd1890-4f4e5a?style=flat-square&labelColor=2a282d&logo=linkedin&logoColor=white" /></a>
-  <a href="https://x.com/atkd1890"><img alt="X @atkd1890" src="https://img.shields.io/badge/X-%40atkd1890-4f4e5a?style=flat-square&labelColor=2a282d&logo=x&logoColor=white" /></a>
-  <a href="https://github.com/atkd1890me"><img alt="ATKD Inc." src="https://img.shields.io/badge/Studio-ATKD_Inc.-4f4e5a?style=flat-square&labelColor=2a282d&logo=github&logoColor=white" /></a>
-</p>
 
 ---
 
