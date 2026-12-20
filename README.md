@@ -17,8 +17,8 @@
   - 🎨 Creator đằng sau **[ATKD Inc.](https://github.com/atkd1890me)** — khởi nghiệp, lập trình, thiết kế, media & storytelling
 
   **🔭 Tầm nhìn**
-  - 🤖 Xây dựng AI agents, automation bots và workflow giúp một người vận hành với hiệu suất như cả một đội ngũ
   - ⚡ Kết hợp kỹ thuật, thiết kế và hạ tầng edge-first để vận hành các sản phẩm độc lập
+  - 🤖 Xây dựng AI agents, automation bots và workflow giúp một người vận hành với hiệu suất như cả một đội ngũ
   - 🌏 Mở rộng hệ sinh thái media, tech và platform kết nối cộng đồng & doanh nghiệp giữa 🇻🇳 Việt Nam và 🇯🇵 Nhật Bản
 
   **🎯 Trọng tâm hiện tại**
@@ -38,8 +38,8 @@
   - 🎨 **[ATKD Inc.](https://github.com/atkd1890me)** を拠点に、起業・開発・デザイン・メディア制作を発信
 
   **🔭 ビジョン**
-  - 🤖 AIエージェント、自動化ボット、ソロ運用ワークフローで、ひとりのアウトプットを組織規模へ拡張する
   - ⚡ 開発・デザイン・エッジ基盤を融合し、独立したプロダクトと発信を継続的に生み出す
+  - 🤖 AIエージェント、自動化ボット、ソロ運用ワークフローで、ひとりのアウトプットを組織規模へ拡張する
   - 🌏 メディア・テック・プラットフォームを通じて、🇻🇳ベトナムと🇯🇵日本のコミュニティ・ビジネスをつなぐ
 
   **🎯 現在のフォーカス**
@@ -80,8 +80,8 @@
 
 ### 🔭 Vision
 
-- 🤖 Building AI agents, automation bots, and solo-operator workflows that scale individual output to team level
 - ⚡ Combining engineering, design, and edge-first web infrastructure to power independent products and storytelling
+- 🤖 Building AI agents, automation bots, and solo-operator workflows that scale individual output to team level
 - 🌏 Growing a cross-border ecosystem of media, tech, and platforms connecting communities and businesses between 🇻🇳 Vietnam and 🇯🇵 Japan
 
 ---
