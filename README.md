@@ -11,16 +11,20 @@
   <br />
 
   **🚀 Về mình**
-  - 🏢 Founder & CEO tại **THN Group Inc.** (Tokyo, Nhật Bản) — xây dựng hệ sinh thái Media, Tech và Platform kết nối cộng đồng Việt – Nhật (THN Media, THN Tech, THN Platform / TAIHEN Network, ETSU, TALENTO)
-  - 💻 **Senior System Engineer** với hơn 10 năm kinh nghiệm từ mobile app (iOS / Android), indie game (Unity) đến hệ thống web full-stack, cloud/DevOps và điều phối phát triển offshore
-  - 🤖 Xây dựng AI agents, automation bots và hệ thống vận hành cho solo operator & doanh nghiệp
   - 🌏 Sống và làm việc tại Tokyo từ năm 2009 (học bổng MEXT — Đại học Osaka & Đại học Kumamoto, Kỹ thuật Máy tính)
+  - 💻 **Senior System Engineer** với hơn 10 năm kinh nghiệm từ mobile app (iOS / Android), indie game (Unity) đến hệ thống web full-stack, cloud/DevOps và điều phối phát triển offshore
+  - 🏢 Founder & CEO tại **THN Group Inc.** (Tokyo, Nhật Bản) — xây dựng hệ sinh thái Media, Tech và Platform kết nối cộng đồng Việt – Nhật (TAIHEN, TALENTO, NHAT, ETSU)
   - 🎨 Creator đằng sau **[ATKD Inc.](https://github.com/atkd1890me)** — khởi nghiệp, lập trình, thiết kế, media & storytelling
 
+  **🔭 Tầm nhìn**
+  - 🤖 **One-Person Company OS** — Xây dựng AI agents, automation bots và workflow giúp một người vận hành với hiệu suất như cả một đội ngũ
+  - 🌏 **Cầu nối số Việt – Nhật** — Mở rộng hệ sinh thái media, tech và platform kết nối cộng đồng & doanh nghiệp giữa 🇻🇳 Việt Nam và 🇯🇵 Nhật Bản
+  - ⚡ **Hệ sinh thái sáng tạo tự chủ** — Kết hợp kỹ thuật, thiết kế và hạ tầng edge-first để vận hành các sản phẩm độc lập
+
   **🎯 Trọng tâm hiện tại**
-  - 🤖 Hệ thống multi-agent & AI automation (Python, agent workflows, tự động hóa vận hành)
+  - 🤖 Hệ thống AI agents & tự động hóa vận hành (Python, multi-agent workflows)
   - ☁️ Web hiện đại & Edge architecture (Next.js, Astro, Cloudflare Workers, Supabase)
-  - 🌐 Mở rộng nền tảng số & cộng đồng xuyên biên giới Việt – Nhật cùng THN Group
+  - 🌐 Phát triển các nền tảng của THN Group (TAIHEN, TALENTO, NHAT, ETSU) và sản phẩm số tại ATKD Inc.
 </details>
 
 <details>
@@ -28,26 +32,29 @@
   <br />
 
   **🚀 自己紹介**
-  - 🏢 **株式会社THN Group** 代表取締役CEO（東京）— 日越クロスボーダーのメディア・テック・プラットフォーム事業（THN Media / THN Tech / THN Platform・TAIHEN Network・ETSU・TALENTO）を展開
-  - 💻 **シニアシステムエンジニア**として10年以上の経験 — iOS / Androidアプリ、Unityゲーム開発からフルスタックWeb、クラウド・DevOps、オフショア開発リードまで幅広く担当
-  - 🤖 AIエージェント、自動化ボット、少人数・ソロ運用のための業務自動化システムを設計・開発
   - 🌏 2009年より国費留学生（MEXT）として来日（大阪大学・熊本大学 情報電気電子工学科卒）
+  - 💻 **シニアシステムエンジニア**として10年以上の経験 — iOS / Androidアプリ、Unityゲーム開発からフルスタックWeb、クラウド・DevOps、オフショア開発リードまで幅広く担当
+  - 🏢 **株式会社THN Group** 代表取締役CEO（東京）— 日越クロスボーダーのメディア・テック・プラットフォーム事業（TAIHEN / TALENTO / NHAT / ETSU）を展開
   - 🎨 **[ATKD Inc.](https://github.com/atkd1890me)** を拠点に、起業・開発・デザイン・メディア制作を発信
 
+  **🔭 ビジョン**
+  - 🤖 **One-Person Company OS** — AIエージェント、自動化ボット、ソロ運用ワークフローで、ひとりのアウトプットを組織規模へ拡張する
+  - 🌏 **日越デジタルブリッジ** — メディア・テック・プラットフォームを通じて、🇻🇳ベトナムと🇯🇵日本のコミュニティ・ビジネスをつなぐ
+  - ⚡ **自律型クリエイティブ基盤** — 開発・デザイン・エッジ基盤を融合し、独立したプロダクトと発信を継続的に生み出す
+
   **🎯 現在のフォーカス**
-  - 🤖 AIエージェント＆業務自動化（Python、エージェントワークフロー、運用自動化）
+  - 🤖 AIエージェント＆業務自動化（Python、マルチエージェントワークフロー）
   - ☁️ モダンWeb＆エッジ基盤（Next.js、Astro、Cloudflare Workers、Supabase）
-  - 🌐 THN Groupにおける日越コミュニティ向けプラットフォームの拡大
+  - 🌐 THN Group（TAIHEN / TALENTO / NHAT / ETSU）および ATKD Inc. のプロダクト拡大
 </details>
 
 ---
 
 ### 🚀 About Me
 
-- 🏢 Founder & CEO at **THN Group Inc.** (Tokyo, Japan) — building a 🇻🇳 Vietnam–🇯🇵 Japan cross-border ecosystem across Media, Tech, and Platforms (TAIHEN Network, ETSU, TALENTO)
-- 💻 **Senior System Engineer** with 10+ years of experience spanning native mobile (iOS / Android), Unity games, full-stack web, cloud/DevOps, and offshore engineering leadership
-- 🤖 Building AI agents, automation bots, and solo-operator workflows
 - 🌏 Based in Tokyo since 2009 (MEXT Scholar — Osaka University & Kumamoto University, Computer Engineering)
+- 💻 **Senior System Engineer** with 10+ years of experience spanning native mobile (iOS / Android), Unity games, full-stack web, cloud/DevOps, and offshore engineering leadership
+- 🏢 Founder & CEO at **THN Group Inc.** (Tokyo, Japan) — building a 🇻🇳 Vietnam–🇯🇵 Japan cross-border ecosystem across Media, Tech, and Platforms (TAIHEN, TALENTO, NHAT, ETSU)
 - 🎨 Creator behind **[ATKD Inc.](https://github.com/atkd1890me)** — startups, coding, design, media & storytelling
 
 ---
@@ -71,19 +78,19 @@
 
 ---
 
-### 🤖 AI & Automation
+### 🔭 Vision
 
-- 🧠 Designing multi-agent workflows and AI-powered operations
-- 🐍 Python automation bots, data pipelines, and scripting
-- ⚡ Edge-first web apps & content automation (Cloudflare Workers, GitHub Actions, headless CMS)
+- 🤖 **One-Person Company OS** — Building AI agents, automation bots, and solo-operator workflows that scale individual output to team level
+- 🌏 **Vietnam–Japan Digital Bridge** — Growing a cross-border ecosystem of media, tech, and platforms connecting communities and businesses between 🇻🇳 Vietnam and 🇯🇵 Japan
+- ⚡ **Autonomous Creative Stack** — Combining engineering, design, and edge-first web infrastructure to power independent products and storytelling
 
 ---
 
 ### 🎯 Current Focus
 
-- 🤖 AI Agents & Automation Systems (Python, agent tooling, solo-operator OS)
+- 🤖 AI Agents & Automation Systems (Python, multi-agent workflows, operational tooling)
 - ☁️ Modern Web & Edge Infrastructure (Next.js, Astro, Cloudflare Workers, Supabase)
-- 🌐 Scaling Vietnam–Japan cross-border platforms and digital products at THN Group
+- 🌐 Scaling THN Group platforms (TAIHEN, TALENTO, NHAT, ETSU) and ATKD Inc. digital products
 
 ---
 
