@@ -68,12 +68,12 @@
 
 <p align="center">
   <strong>Backend &amp; Automation</strong><br />
-  <img src="https://skillicons.dev/icons?i=py,nodejs,bun,php,laravel,dotnet,bash" height="36" alt="Python, Node.js, Bun, PHP, Laravel, .NET, Bash" />
+  <img src="https://skillicons.dev/icons?i=py,nodejs,bun,php,laravel,dotnet,bash,lua" height="36" alt="Python, Node.js, Bun, PHP, Laravel, .NET, Bash, Lua" />
 </p>
 
 <p align="center">
   <strong>Cloud, DevOps &amp; Data</strong><br />
-  <img src="https://skillicons.dev/icons?i=cloudflare,aws,azure,docker,githubactions,supabase,firebase,postgres,mysql,sqlite,redis" height="36" alt="Cloudflare, AWS, Azure, Docker, GitHub Actions, Supabase, Firebase, PostgreSQL, MySQL, SQLite, Redis" />
+  <img src="https://skillicons.dev/icons?i=cloudflare,aws,azure,docker,supabase,firebase,postgres,mysql,sqlite" height="36" alt="Cloudflare, AWS, Azure, Docker, Supabase, Firebase, PostgreSQL, MySQL, SQLite" />
 </p>
 
 <p align="center">
