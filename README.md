@@ -62,10 +62,23 @@
 ### 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=swift,kotlin,java,cs,unity,ts,js,react,nextjs,vue,astro,tailwind" alt="Mobile, Game and Frontend Tech Stack" />
+  <strong>Web Frontend</strong><br />
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,vue,astro,tailwind" height="36" alt="TypeScript, JavaScript, React, Next.js, Vue, Astro, Tailwind CSS" />
 </p>
+
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,nodejs,php,laravel,postgres,supabase,firebase,aws,azure,cloudflare,docker,githubactions" alt="Backend, Cloud and DevOps Tech Stack" />
+  <strong>Backend &amp; Automation</strong><br />
+  <img src="https://skillicons.dev/icons?i=py,nodejs,bun,php,laravel,dotnet,bash" height="36" alt="Python, Node.js, Bun, PHP, Laravel, .NET, Bash" />
+</p>
+
+<p align="center">
+  <strong>Cloud, DevOps &amp; Data</strong><br />
+  <img src="https://skillicons.dev/icons?i=cloudflare,aws,azure,docker,githubactions,supabase,firebase,postgres,mysql,sqlite,redis" height="36" alt="Cloudflare, AWS, Azure, Docker, GitHub Actions, Supabase, Firebase, PostgreSQL, MySQL, SQLite, Redis" />
+</p>
+
+<p align="center">
+  <strong>Mobile &amp; Games</strong><br />
+  <img src="https://skillicons.dev/icons?i=swift,kotlin,java,cs,unity" height="36" alt="Swift, Kotlin, Java, C#, Unity" />
 </p>
 
 ---
